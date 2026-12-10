@@ -1,0 +1,14 @@
+USERNAME./      STATUS./               UUID./
+ReenAlive_      Alive                  UNKNOW
+starniel_VIX    Alive                  3301
+0__TheVoid__0   Alive                  2841
+CRA$HIX         Alive                  UNKNOW
+xXPixelGhostXx  Alive                  2842
+brajaxu         Alive                  UNKNOW
+BlockHead572    Terminated             0572
+dakitio         Alive                  UNKNOW
+XxDarkBuilderxX Terminated             Terminated
+
+... 4 other players not displayed in list, all terminated.
+
+[]This list may change occasionally.
