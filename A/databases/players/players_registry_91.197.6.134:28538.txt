@@ -1,4 +1,4 @@
-USERNAME./      STATUS./               UUID./
+USERNAME.       STATUS.                UUID.
 ReenAlive_      Alive                  
 starniel_VIX    Alive                  3301
 0__TheVoid__0   Alive                  2841
@@ -8,7 +8,14 @@ brajaxu         Alive
 BlockHead572    Terminated             0572
 dakitio         Alive                  
 XxDarkBuilderxX Terminated             0574
-
-... 4 other players not displayed in list, all terminated.
+Yami_LeGoat     Alive                  3141
+Ekiize          Alive                  3650
+Tymx_213        Alive                  
+Maelrei         Alive                  
+SteveMiner12    Terminated             1212
+LucyTheBest     Unknow                 1231
+FireCracker     Terminated             1203
+LavaBlue        Terminated             1222
+CreeperDUDE     Terminated             2391
 
 []This list may change occasionally.
